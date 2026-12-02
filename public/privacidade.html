@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eva — Política de Privacidade e Termos de Uso</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.7;color:#2A1F28;background:#FFF5F7;margin:0}
+  main{max-width:760px;margin:0 auto;padding:28px 20px 80px}
+  h1{font-size:28px;margin:0 0 6px} h2{font-size:21px;margin:38px 0 8px;color:#C95570} h3{font-size:16px;margin:22px 0 4px}
+  a{color:#C95570} nav{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0 26px;font-size:15px}
+  table{border-collapse:collapse;width:100%;font-size:14px;background:#fff} td,th{border:1px solid #F0C9D2;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#FFE4EC} mark{background:#FFF3A3;padding:0 3px;border-radius:3px}
+  .aviso{background:#fff;border:1px solid #F0C9D2;border-radius:12px;padding:14px 16px;font-size:15px}
+  small{color:#6b5a66}
+</style>
+</head>
+<body>
+<main>
+<h1>Eva</h1>
+<small>Última atualização: <mark>20/11/2026</mark></small>
+<nav><a href="#privacidade">Política de Privacidade</a><a href="#termos">Termos de Uso</a><a href="#excluir-conta">Como excluir sua conta</a></nav>
+
+<div class="aviso"><strong>O Eva não substitui os serviços de emergência.</strong> Em perigo imediato, ligue <strong>190</strong> (Polícia) ou <strong>180</strong> (Central de Atendimento à Mulher).</div>
+
+<h2 id="privacidade">Política de Privacidade</h2>
+<p>Esta política explica quais dados o aplicativo Eva trata, para que, com quem os compartilhamos e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+
+<h3>1. Quem é o responsável</h3>
+<p>O Eva é desenvolvido por <mark>alunos de Ciência da Computação do IFSP Campus Jacareí, acompanhados pela professora Flávia Beatriz</mark>. Contato para assuntos de privacidade: <mark>projetoeva.jcr@ifsp.edu.br</mark>.</p>
+
+<h3>2. Dados que tratamos</h3>
+<table>
+<tr><th>Dado</th><th>Quando</th><th>Para quê</th></tr>
+<tr><td>Nome, data de nascimento, e-mail e senha</td><td>No cadastro</td><td>Criar e proteger sua conta. A senha é guardada de forma protegida pelo serviço de login (não temos acesso a ela em texto).</td></tr>
+<tr><td>Contatos de confiança (nome, relação e telefone)</td><td>Quando você os cadastra</td><td>Enviar o alerta de emergência a essas pessoas.</td></tr>
+<tr><td>Localização do aparelho</td><td>Pedida ao abrir a tela de emergência</td><td>Incluir o link do mapa no alerta. Só é enviada ao servidor quando você aciona o pânico.</td></tr>
+<tr><td>Registro de acionamentos (data, localização, quantos envios deram certo ou falharam)</td><td>Ao acionar o pânico</td><td>Controle de uso, prevenção de abuso e correção de problemas.</td></tr>
+<tr><td>Diário (título e texto) e PIN do diário</td><td>Quando você escreve e cria o PIN</td><td>Guardar seus registros. O PIN é guardado como código embaralhado (hash).</td></tr>
+<tr><td>Preferências do app</td><td>Quando você altera as configurações</td><td>Lembrar suas escolhas.</td></tr>
+<tr><td>Feedback (nota, categoria e comentário)</td><td>Quando você envia</td><td>Melhorar o app.</td></tr>
+</table>
+<p>Não usamos publicidade nem vendemos dados.</p>
+
+<h3>3. Base legal</h3>
+<p>Tratamos seus dados para executar o serviço que você pediu ao criar a conta e, no caso de localização e contatos, com o seu consentimento, que você pode retirar a qualquer momento (por exemplo, apagando um contato ou a conta).</p>
+
+<h3>4. Com quem compartilhamos</h3>
+<ul>
+<li><strong>Supabase</strong>: login, banco de dados e funções do servidor. Região dos dados: <mark>sa-east-1</mark>.</li>
+<li><strong>Twilio</strong>: envio dos SMS de alerta. Recebe o telefone do contato e o texto da mensagem, que contém seu nome, a hora e o link da localização.</li>
+<li><strong>Netlify</strong>: hospedagem do site e do app.</li>
+<li><strong>Google Fonts</strong>: o app carrega a fonte Inter do Google, o que pode expor seu endereço de IP à Google.</li>
+<li><strong>Seus contatos de confiança</strong>: recebem o SMS de alerta quando você aciona o pânico.</li>
+</ul>
+<p>Esses serviços podem processar dados fora do Brasil (por exemplo, nos Estados Unidos).</p>
+
+<h3>5. Segurança e limites</h3>
+<ul>
+<li>Seus dados ficam protegidos por login e por regras de acesso que permitem a cada pessoa ver somente os próprios dados.</li>
+<li>O conteúdo do diário <strong>não tem criptografia de ponta a ponta</strong>: o PIN trava a tela do app, mas não impede o acesso técnico ao banco por quem administra o sistema.</li>
+<li>SMS não é um canal seguro nem garante entrega ou leitura. Se o envio falhar, o app oferece enviar a mensagem manualmente e ligar para o 190 e o 180.</li>
+</ul>
+
+<h3>6. Por quanto tempo guardamos</h3>
+<p>Enquanto sua conta existir. Ao excluí-la, apagamos seu perfil, contatos, diário, feedbacks e registros de acionamento. Serviços terceiros (como o Twilio) podem manter registros de envio por prazo próprio.</p>
+
+<h3>7. Seus direitos</h3>
+<p>Você pode pedir confirmação do tratamento, acesso, correção, anonimização, portabilidade, eliminação dos dados, informação sobre compartilhamentos e a revogação do consentimento. Escreva para <mark>projetoeva.jcr@ifsp.edu.br</mark>. Você também pode apagar tudo sozinha, como descrito <a href="#excluir-conta">abaixo</a>.</p>
+
+<h3>8. Seus contatos de confiança</h3>
+<p>Ao cadastrar alguém, você declara que essa pessoa concorda em receber o alerta. Quem for cadastrada e quiser deixar de receber mensagens pode escrever para <mark>projetoeva.jcr@ifsp.edu.br</mark>.</p>
+
+<h3>9. Crianças e adolescentes</h3>
+<p><mark>O app é destinado a maiores de 16 anos.</mark></p>
+
+<h3>10. Mudanças nesta política</h3>
+<p>Se mudarmos algo importante, avisaremos no app. A data de atualização fica no topo desta página.</p>
+
+<h2 id="termos">Termos de Uso</h2>
+<ol>
+<li><strong>O que é o Eva.</strong> Um aplicativo de apoio à segurança pessoal, com alerta de emergência, contatos de confiança, diário e informações de apoio.</li>
+<li><strong>Não é serviço de emergência.</strong> O Eva não aciona a polícia nem garante que uma mensagem será recebida ou lida. Em risco, ligue 190 ou 180.</li>
+<li><strong>Sua conta.</strong> Você deve informar dados verdadeiros e manter sua senha e seu PIN em segredo.</li>
+<li><strong>Uso adequado.</strong> Não use o app para assediar, enganar ou prejudicar outras pessoas, nem para acionar alertas falsos. Podemos limitar ou encerrar contas em caso de abuso.</li>
+<li><strong>Disponibilidade.</strong> O app depende de internet, GPS, operadoras e serviços de terceiros, e pode ficar indisponível ou apresentar falhas. É um projeto em desenvolvimento.</li>
+<li><strong>Responsabilidade.</strong> Na medida permitida em lei, não nos responsabilizamos por falhas de entrega de mensagens, de localização ou de serviços de terceiros.</li>
+<li><strong>Lei aplicável.</strong> Estes termos seguem a lei brasileira. Foro: <mark>[CONFIRMAR]</mark>.</li>
+</ol>
+
+<h2 id="excluir-conta">Como excluir sua conta e seus dados</h2>
+<p><strong>Pelo aplicativo:</strong> Perfil → Configurações → Excluir conta → digite EXCLUIR e confirme.</p>
+<p><strong>Sem acesso ao app:</strong> envie um e-mail para <mark>projetoeva.jcr@ifsp.edu.br</mark>, a partir do e-mail cadastrado na conta, pedindo a exclusão. Responderemos em até <mark>7 dias</mark>.</p>
+<p><strong>O que é apagado:</strong> perfil, contatos de confiança, registros do diário, feedbacks, registros de acionamento e o seu login. A exclusão é definitiva e não pode ser desfeita.</p>
+</main>
+</body>
+</html>
